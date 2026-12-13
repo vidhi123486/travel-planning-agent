@@ -100,11 +100,11 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
 
 Implemented in `app/rag/ingestion.py` and `app/rag/retriever.py` with curated documents in `data/knowledge_base/`:
 
-- **Supported Formats**: `.txt`, `.md`, `.pdf` (via `pypdf`), and structured `.json`.
+- **Supported Formats**: `.txt`, `.md`, `.pdf`, and structured `.json`.
 - **Chunking**: Configurable `chunk_text(text, chunk_size=500, chunk_overlap=80)` splitting on paragraph, sentence, and whitespace boundaries with sliding overlap.
 - **Embeddings & Offline Fallback**:
-  - Uses `sentence-transformers/all-MiniLM-L6-v2` by default when `USE_OFFLINE_EMBEDDINGS=false` and the model is available.
-  - Automatically falls back to `OfflineDeterministicEmbeddingFunction` (384-dim L2-normalized unigram/bigram/character-trigram hashing with travel synonym expansion) whenever `USE_OFFLINE_EMBEDDINGS=true` or HuggingFace model loading fails offline.
+  - Uses `sentence-transformers` by default when `USE_OFFLINE_EMBEDDINGS=false` and the model is available.
+  - Automatically falls back to `OfflineDeterministicEmbeddingFunction` whenever `USE_OFFLINE_EMBEDDINGS=true` or HuggingFace model loading fails offline.
 - **Persistent Vector Store & Citations**:
   - Stored in ChromaDB (`CHROMA_PERSIST_DIR`, collection `"travel_knowledge"`, cosine space) with deterministic chunk IDs (`{source}::chunk_{idx}`) for idempotent upserts.
   - Auto-ingests on FastAPI startup if the collection is missing or empty.
