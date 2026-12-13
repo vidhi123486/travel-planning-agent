@@ -82,8 +82,8 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
 | 1 | `app/tools/flight_search.py` | `search_transport` (`search_flights`) | Searches flights, trains, and overnight Volvo/HRTC buses. |
 | 2 | `app/tools/hotel_search.py` | `search_hotels` | Filters stays by city, nights, nightly budget, rating, and type (`hostel`, `budget hotel`, `boutique`, `resort`). |
 | 3 | `app/tools/weather.py` | `get_weather_forecast` | Live **Open-Meteo** daily forecast, precipitation risk, travel advisories, and packing tips (with seasonal fallback). |
-| 4 | `app/tools/places.py` | `search_places` | Live **OpenTripMap** attractions/POIs (with local catalog fallback), zones, `best_slot`, and `crowd_level` filtering. |
-| 5 | `app/tools/food.py` | `recommend_food` | Recommends local restaurants filtered by dietary restrictions (`vegetarian`, `vegan`, `jain`, `gluten-free`), cuisine, and cost tier. |
+| 4 | `app/tools/places.py` | `search_places` | Live **OpenTripMap** attractions/POIs (with local catalog fallback), zones, `best_slot` filtering. |
+| 5 | `app/tools/food.py` | `recommend_food` | Recommends local restaurants filtered by dietary restrictions (`vegetarian`, `vegan`, `jain`), cuisine, and cost tier. |
 | 6 | `app/tools/maps_distance.py` | `calculate_distance` | Computes inter-city and intra-city zone distances and travel durations with Haversine fallback. |
 | 7 | `app/tools/budget_estimator.py` | `estimate_budget` | Calculates itemized trip cost (`transport`, `accommodation`, `food`, `activities`, `buffer`), budget delta, and optimization suggestions. |
 
