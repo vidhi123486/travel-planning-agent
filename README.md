@@ -73,9 +73,9 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
 ## 7 Independent Travel Tools & External/Mocked API Disclosure
 
 > **Live & Mocked API Disclosure**:
-> - **Weather (`app/tools/weather.py`)**: Uses live **Open-Meteo** geocoding + forecast API (`USE_LIVE_APIS=true`, optional `OPENMETEO_API_KEY`) with automatic fallback to seasonal profiles when offline or out of forecast range.
+> - **Weather (`app/tools/weather.py`)**: Uses live **Open-Meteo** geocoding + forecast API (`USE_LIVE_APIS=true`) with automatic fallback to seasonal profiles when offline or out of forecast range.
 > - **Places & Attractions (`app/tools/places.py`)**: Uses live **OpenTripMap** places API when `OPENTRIPMAP_API_KEY` and `USE_LIVE_APIS=true` are configured, with automatic fallback to the local catalog.
-> - **Transport, Hotels, Food, Maps Distance & Budget (`INR` only)**: Deterministic mocked service providers (`"mocked": True`) covering `Delhi`, `Manali`, `Kullu-Bhuntar`, `Jaipur`, `Rishikesh`, `Goa`, `Leh-Ladakh`, `Munnar`, and `Udaipur`.
+> - **Transport, Hotels, Food, Maps Distance & Budget**: Deterministic mocked service providers (`"mocked": True`) covering `Delhi`, `Manali`, `Jaipur`, `Rishikesh`, `Goa`, `Leh-Ladakh`, `Munnar`, and `Udaipur`.
 
 | # | Module | Function | Responsibility |
 |---|---|---|---|
