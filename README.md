@@ -1,6 +1,6 @@
 # AI-Powered Travel Planning Agent
 
-A modular, production-structured **AI-Powered Travel Planning Agent** exposed through a RESTful **FastAPI** interface (`POST /chat`, `GET /history`, `GET /health`, `POST /kb/ingest`). It combines **LangGraph** multi-agent orchestration with **Gemini API**, **ChromaDB** Retrieval-Augmented Generation (RAG) with grounded citations, **7 independent travel tools** (including live **Open-Meteo** weather and **OpenTripMap** attractions with offline fallback), **self-reflection & replanning**, **Human-in-the-Loop (HITL)** checkpoints, and persistent relational user/trip memory via **PostgreSQL** (with automatic **SQLite** fallback for local development and testing).
+A modular, production-structured **AI-Powered Travel Planning Agent** exposed through a RESTful **FastAPI** interface (`POST /chat`, `GET /history`, `GET /health`, `POST /kb/ingest`). It combines **LangGraph** multi-agent orchestration with **Gemini API**, **ChromaDB** Retrieval-Augmented Generation (RAG) with grounded citations, **7 independent travel tools** (including live **Open-Meteo** weather and **OpenTripMap** attractions with offline fallback), **self-reflection & replanning**, **Human-in-the-Loop (HITL)** checkpoints, and persistent relational user/trip memory via **PostgreSQL**.
 
 ---
 
