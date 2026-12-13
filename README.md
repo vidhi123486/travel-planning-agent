@@ -51,13 +51,13 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
    - Optionally recalls historical feedback from the `user_memories` Chroma collection.
 
 3. **`transport_stay_node` (Transport & Accommodation Agent)**
-   - Invokes `search_transport`, `search_hotels`, and `calculate_distance` when selected for the intent, computing round-trip transport pricing in INR and matching hotel options.
+   - Invokes `search_transport`, `search_hotels`, and `calculate_distance` when selected for the intent, computing round-trip transport pricing and matching hotel options.
 
 4. **`experiences_node` (Local Experiences & Weather Agent)**
    - Invokes `get_weather_forecast`, `search_places` (with `exclude_crowded=True` for peaceful/low-crowd queries), and `recommend_food` (filtered by dietary restrictions such as vegetarian, vegan, or Jain).
 
 5. **`optimizer_node` (Budget & Itinerary Optimizer)**
-   - Performs cost arithmetic and budget breakdown strictly in **INR**.
+   - Performs cost arithmetic and budget breakdown.
    - Clusters attractions by geographical `zone` and `best_slot` (`morning`, `afternoon`, `evening`) to minimize backtracking across days.
    - On replan iterations (`replan_count > 0`), shifts toward lower-cost transport (e.g., overnight Volvo bus instead of flight) and budget accommodation tiers.
 
