@@ -1,0 +1,15 @@
+# Environments
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local runtime databases & vector stores
+data/chroma_db/
+data/*.db
+data/*.sqlite*

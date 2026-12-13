@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Delhi Heritage, Zones & Budget Travel Guide",
+    "destination": "delhi",
+    "category": "destination_guide",
+    "content": "Delhi blends Mughal monuments, colonial boulevards, and vibrant bazaars. Key zones include Old Delhi (Red Fort, Jama Masjid, Chandni Chowk), Central Delhi (India Gate, Connaught Place, Agrasen ki Baoli, Jantar Mantar), and South Delhi (Qutub Minar, Humayun's Tomb, Lotus Temple, Hauz Khas Village, Lodhi Gardens). Use the Delhi Metro (Airport Express, Yellow, Violet lines) to bypass traffic for INR 20–60 per ride. Lodhi Gardens and Agrasen ki Baoli offer peaceful morning walks with free entry. Budget hostels in Paharganj or South Delhi start around INR 700–1,400/night."
+  },
+  {
+    "title": "Jaipur Pink City Palaces, Forts & Planning Guide",
+    "destination": "jaipur",
+    "category": "destination_guide",
+    "content": "Jaipur, Rajasthan's Pink City, connects easily from Delhi via the 4.5-hour Shatabdi/Vande Bharat train or NH-48 expressway. Cluster sightseeing by zone: Amer Zone (Amer Fort at 08:00 AM opening, Panna Meena ka Kund stepwell, Nahargarh Fort sunset overlook, Jal Mahal photo stop) and Old City Zone (Hawa Mahal morning facade light, City Palace, Jantar Mantar, Bapu Bazaar). Buying the composite Amber-Nahargarh-Jantar Mantar ticket saves money. Budget heritage havelis in Bani Park or MI Road cost INR 1,200–2,500/night."
+  },
+  {
+    "title": "Rishikesh Yoga, River Rafting & Valley Trails Guide",
+    "destination": "rishikesh",
+    "category": "destination_guide",
+    "content": "Rishikesh sits at the Himalayan foothills along the sacred Ganga River, 240 km (5.5 hours) northeast of Delhi by highway or train to Haridwar/Yog Nagari Rishikesh. Key zones include Tapovan (yoga shalas, hostels, Neer Garh Waterfall), Ram Jhula & Parmarth Niketan (evening Ganga Aarti at sunset, Beatles Ashram / Chaurasi Kutia), and Shivpuri (16 km upstream river rafting camps). For peaceful mountain views away from main bridges, hike early morning to Kunjapuri Temple sunrise ridge or explore Vashishta Guha riverside cave."
+  },
+  {
+    "title": "Goa Beaches, Heritage & Peaceful South Goa Guide",
+    "destination": "goa",
+    "category": "destination_guide",
+    "content": "Goa splits cleanly into energetic North Goa (Fort Aguada, Chapora Fort, Anjuna, Vagator, Assagao cafes) and serene, low-crowd South Goa (Palolem, Agonda, Cabo de Rama Fort, Cola Beach lagoon), plus UNESCO heritage Old Goa churches and Fontainhas Latin Quarter in Panjim. Renting a scooter (INR 350–450/day) or using pre-paid airport taxis (GOI Dabolim or GOX Mopa) is standard. October to March brings dry sunny beach weather; June to September brings lush monsoon waterfalls like Dudhsagar at half the hotel prices."
+  },
+  {
+    "title": "Leh-Ladakh High-Altitude Circuits & Acclimatization Guide",
+    "destination": "leh-ladakh",
+    "category": "destination_guide",
+    "content": "Leh-Ladakh (3,500 m) is reachable via direct 1.5-hour flights from Delhi to Kushok Bakula Rimpochee Airport (IXL) or scenic summer highways from Manali/Srinagar (June–September). Spend Days 1–2 resting in Leh Town (Shanti Stupa, Leh Palace, Hall of Fame, Sangam confluence) to acclimatize before crossing Khardung La (5,359 m) to Nubra Valley (Diskit Monastery, Hunder sand dunes) or Chang La to Pangong Tso Lake. Inner Line / Environment Fee permits are required for Nubra and Pangong. Homestays in Sham Valley and Nubra cost INR 1,200–2,200/night."
+  },
+  {
+    "title": "Munnar Tea Plantations, Wildlife & Peaceful Hills Guide",
+    "destination": "munnar",
+    "category": "destination_guide",
+    "content": "Munnar in Kerala's Western Ghats (1,600 m) is accessed via Kochi International Airport (COK, ~110 km / 3.5 hours by scenic hill road) or Aluva railway station. Highlights include Eravikulam National Park (home to endangered Nilgiri Tahr; book morning slots online), Kolukkumalai Sunrise Jeep & Tea Estate, Lockhart Tea Museum, Mattupetty Dam, and peaceful ridge hikes at Chokramudi Peak and Lakshmi Hills. Munnar offers cooler misty air year-round and great value eco-cottages (INR 1,400–2,800/night) away from crowded city centers."
+  },
+  {
+    "title": "Udaipur Lakes, Heritage Palaces & Sunset Hills Guide",
+    "destination": "udaipur",
+    "category": "destination_guide",
+    "content": "Udaipur, Rajasthan's City of Lakes, connects easily from Delhi via overnight Mewar/Chetak Express trains (11.5h), overnight sleeper buses (12h), or 1h20m direct flights to Maharana Pratap Airport (UDR). Cluster sightseeing by zone: Old City & Lake Pichola (City Palace at 09:30 AM opening, Jagdish Temple, Lake Pichola boat ride, Gangaur Ghat & Bagore Ki Haveli evening folk dance), Fateh Sagar Zone (Fateh Sagar Lake promenade, Saheliyon Ki Bari gardens), and Sajjangarh Hills (Monsoon Palace sunset overlook and Shilpgram crafts village). Budget lakeside guesthouses in Lal Ghat or Chandpole start around INR 1,100–2,200/night."
+  }
+]
