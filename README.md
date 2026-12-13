@@ -8,34 +8,31 @@ A modular, production-structured **AI-Powered Travel Planning Agent** exposed th
 
 ```mermaid
 flowchart TD
-    Client["REST Client / Swagger UI (/docs)"] --> API["FastAPI Interface (/chat, /history, /health, /kb/ingest)"]
-    API --> Memory["SQLAlchemy Async Memory Manager (PostgreSQL / SQLite)"]
-    API --> Graph["LangGraph Multi-Agent Orchestrator"]
+    User["User / Swagger UI (/docs)"] --> API["FastAPI REST API (/chat, /history, /health, /kb/ingest)"]
 
-    subgraph Agents["Multi-Agent Collaboration"]
-        Sup["1. Supervisor / Router Node"]
-        Res["2. Travel Research Node (RAG)"]
-        TS["3. Transport & Stay Node"]
-        Exp["4. Experiences & Advisory Node"]
-        Opt["5. Budget & Itinerary Optimizer Node"]
-        Ref["6. Self-Reflection & HITL Reviewer Node"]
+    API <--> Memory["Memory Layer (SQLAlchemy + PostgreSQL)"]
+    API --> Graph["LangGraph Agent Orchestrator"]
 
-        Sup -- "clarification / HITL decision" --> API
-        Sup --> Res
-        Res -- "transport / stay needed" --> TS --> Exp
-        Res -- "experiences only" --> Exp
-        Res -- "budget query only" --> Opt
-        Exp --> Opt --> Ref
-        Ref -- "Constraint Failed (Replan <= MAX_REPLAN_ITERATIONS)" --> Opt
-        Ref -- "HITL Approval / Final Plan" --> API
+    subgraph Agents["6 Specialized Agents"]
+        A1["1. Supervisor (Intent & Routing)"] --> A2["2. Travel Research (RAG)"]
+        A2 --> A3["3. Transport & Stay"]
+        A3 --> A4["4. Experiences & Weather"]
+        A4 --> A5["5. Budget & Itinerary Optimizer"]
+        A5 --> A6["6. Reflection & HITL Reviewer"]
+        A6 -- "Replan if over budget" --> A5
     end
 
     Graph --> Agents
-    Agents --> LLM["Gemini API (LLM Reasoning & Summaries)"]
-    Memory --> DB["PostgreSQL / SQLite (Users, Preferences, Trips, Messages)"]
-    Res --> RAG["RAG Pipeline (SentenceTransformers + ChromaDB)"]
-    TS & Exp & Opt --> Tools["7 Travel Tools (Open-Meteo, OpenTripMap + Mocked Providers)"]
-    Tools --> Ext["External APIs (Open-Meteo Weather, OpenTripMap Places)"]
+    A6 -- "Final Plan / Approval Prompt" --> API
+
+    A2 --> RAG["RAG Pipeline (Chunking + all-MiniLM-L6-v2 Embeddings)"]
+    RAG --> Chroma["ChromaDB Vector Database"]
+
+    Agents --> Tools["7 Travel Tools (Transport, Hotels, Food, Maps, Budget, Weather, Places)"]
+
+    Agents --> Gemini["External API: Google Gemini"]
+    Tools --> WeatherAPI["External API: Open-Meteo"]
+    Tools --> PlacesAPI["External API: OpenTripMap"]
 ```
 
 ---
