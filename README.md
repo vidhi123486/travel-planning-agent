@@ -118,11 +118,9 @@ Configuration is managed via `app/core/config.py` (`Settings`) and `.env`:
 
 | Variable | Default | Description |
 |---|---|---|
-| `LLM_PROVIDER` | `gemini` | `gemini`, `openai`, or `mock` (deterministic offline mode) |
+| `LLM_PROVIDER` | `gemini` | `gemini`, or `mock` (deterministic offline mode) |
 | `GEMINI_API_KEY` / `GEMINI_MODEL` | `""` / `gemini-3.5-flash-lite` | Google Gemini credentials and model |
-| `OPENAI_API_KEY` / `OPENAI_MODEL` | `""` / `gpt-4o-mini` | OpenAI credentials and model |
 | `USE_LIVE_APIS` | `true` | Enable live Open-Meteo & OpenTripMap calls (falls back to mock if offline/unavailable) |
-| `OPENMETEO_API_KEY` | `""` | Optional commercial Open-Meteo API key (leave empty for free tier) |
 | `OPENTRIPMAP_API_KEY` | `""` | OpenTripMap API key for live attractions/places search |
 | `DATABASE_URL` | `sqlite+aiosqlite:///./data/travel_agent.db` | SQLAlchemy async URL; set to `postgresql+asyncpg://travel_user:travel_pass@localhost:5432/travel_db` for PostgreSQL |
 | `CHROMA_PERSIST_DIR` | `./data/chroma_db` | Persistent ChromaDB directory |
