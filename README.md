@@ -106,7 +106,7 @@ Implemented in `app/rag/ingestion.py` and `app/rag/retriever.py` with curated do
   - Uses `sentence-transformers` by default when `USE_OFFLINE_EMBEDDINGS=false` and the model is available.
   - Automatically falls back to `OfflineDeterministicEmbeddingFunction` whenever `USE_OFFLINE_EMBEDDINGS=true` or HuggingFace model loading fails offline.
 - **Persistent Vector Store & Citations**:
-  - Stored in ChromaDB (`CHROMA_PERSIST_DIR`, collection `"travel_knowledge"`, cosine space) with deterministic chunk IDs (`{source}::chunk_{idx}`) for idempotent upserts.
+  - Stored in ChromaDB (`CHROMA_PERSIST_DIR`, collection `"travel_knowledge"`) with deterministic chunk IDs (`{source}::chunk_{idx}`) for idempotent upserts.
   - Auto-ingests on FastAPI startup if the collection is missing or empty.
   - Returns grounded citations containing `chunk_id`, `source`, `destination`, `category`, `score` (`[0.0, 1.0]`), and `content`.
 
