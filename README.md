@@ -59,7 +59,7 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
 5. **`optimizer_node` (Budget & Itinerary Optimizer)**
    - Performs cost arithmetic and budget breakdown.
    - Clusters attractions by geographical `zone` and `best_slot` (`morning`, `afternoon`, `evening`) to minimize backtracking across days.
-   - On replan iterations (`replan_count > 0`), shifts toward lower-cost transport (e.g., overnight Volvo bus instead of flight) and budget accommodation tiers.
+   - On replan iterations (`replan_count > 0`), shifts toward lower-cost transport and budget accommodation tiers.
 
 6. **`reflection_node` (Self-Reflection Loop & HITL Reviewer)**
    - Verifies budget (`total <= budget`), day coverage (`len(itinerary) == days`), dietary/accommodation adherence, and route logic.
