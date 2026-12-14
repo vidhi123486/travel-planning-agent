@@ -42,7 +42,7 @@ flowchart TD
 The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/graph.py`) coordinates six specialized nodes over a shared `TravelAgentState`:
 
 1. **`supervisor_node` (Planner & Router)**
-   - Parses user intent (`trip_planning`, `replan`, `semantic_search`, `budget_query`, `weather_query`, `food_query`, `hitl_approval`, `hitl_rejected`, `clarification_needed`) using LLM JSON extraction when configured (`gemini` / `openai`) with deterministic regex/keyword extraction fallback (`LLM_PROVIDER=mock`).
+   - Parses user intent (`trip_planning`, `replan`, `semantic_search`, `budget_query`, `weather_query`, `food_query`, `hitl_approval`, `hitl_rejected`, `clarification_needed`) using LLM JSON extraction when configured (`gemini`) with deterministic regex/keyword extraction fallback (`LLM_PROVIDER=mock`).
    - Merges long-term user preferences (`dietary_restrictions`, `accommodation_types`, `travel_styles`) across sessions while **never** auto-filling a missing destination from `preferred_destinations`.
    - Carries forward partial slots across clarification turns and selects only relevant tools via `select_tools_for_intent`.
 
