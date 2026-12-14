@@ -66,7 +66,7 @@ The orchestrator (`app/agents/state.py`, `app/agents/nodes.py`, `app/agents/grap
    - **Self-Reflection Loop**: If the plan exceeds budget and `replan_count < MAX_REPLAN_ITERATIONS` (default `2`), routes back to `optimizer_node` with tighter cost constraints.
    - **HITL Checkpoints**:
      - **Clarification Checkpoint (`status="clarification_needed"`)**: Pauses when critical trip details (such as `destination` or `days`) are missing and prompts the user.
-     - **Over-Budget Approval Checkpoint (`status="awaiting_approval"`)**: Pauses when the optimized cost still exceeds the budget after max replan iterations (highlighting comparisons against `HITL_BUDGET_THRESHOLD_MULTIPLIER`), letting the user approve (`approve_plan=true`), reject (`approve_plan=false`), or revise constraints via `POST /chat` with `trip_id`.
+     - **Over-Budget Approval Checkpoint (`status="awaiting_approval"`)**: Pauses when the optimized cost still exceeds the budget after max replan iterations, letting the user approve (`approve_plan=true`), reject (`approve_plan=false`), or revise constraints via `POST /chat` with `trip_id`.
 
 ---
 
